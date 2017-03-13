@@ -40,4 +40,24 @@
 
 * - Translators between applications and operating system
 
-* \bin- stands for binary- this folder contains files or programs that can be executed
+* /bin- stands for binary- this folder contains files or programs that can be executed
+
+* OSX root is /
+
+* OSX user folder is /home/me
+
+# Linux
+
+* Linus root is / 
+
+* /home/
+This is all of the user data
+
+* /bin
+Stands for binary, which means something that has been compiled into machine language.
+
+* /var/log
+This is where an application saves log files
+
+
+
